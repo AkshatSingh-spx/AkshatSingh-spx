@@ -84,9 +84,9 @@ Prompt Engineering • RAG Fundamentals • LangChain (Basic)
 
 ## 📫 Connect With Me
 
-- 💼 LinkedIn: https://linkedin.com/in/YOUR_LINK
-- 📧 Email: YOUR_EMAIL
-- 🌐 Portfolio: YOUR_PORTFOLIO (Optional)
+- 💼 LinkedIn: https://www.linkedin.com/in/akshatsingh01/
+- 📧 Email: workwithakshat1@gmail.com
+- 🌐 Portfolio: https://github.com/AkshatSingh-spx/
 
 ---
 
