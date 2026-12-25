@@ -9,7 +9,7 @@ Building scalable backend systems, designing REST APIs, and exploring AI-powered
 
 ## 🚀 About Me
 
-I'm a Backend Software Engineer with 3+ years of experience building scalable applications using Java and Spring Boot. I enjoy solving backend challenges, designing clean APIs, optimizing performance, and learning modern cloud and AI technologies.
+I'm a Backend Software Engineer with 6+ months of experience building scalable applications using Java and Spring Boot. I enjoy solving backend challenges, designing clean APIs, optimizing performance, and learning modern cloud and AI technologies.
 
 - 🔭 Currently working on Java & Spring Boot backend applications
 - 🌱 Learning Generative AI, RAG, LangChain, and Cloud Architecture
